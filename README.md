@@ -83,6 +83,10 @@ Edit **`TARGET.md`** before cloning:
 - **Scope** — what's in/out of scope
 - **Customization plans** — modifications to apply after the base clone
 
+## Seller Copilot smoke test
+
+Fake-door landing at `/seller/copilot` (PostHog-instrumented A/B via the `copilot_personalized` flag). Optional analytics: copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_POSTHOG_KEY` (and `NEXT_PUBLIC_POSTHOG_HOST`); the app runs fine with no key (analytics is a no-op).
+
 ## License
 
 MIT
